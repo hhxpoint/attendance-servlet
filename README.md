@@ -205,10 +205,6 @@ mvn tomcat7:run
 | `/dept/list` | GET | 部门列表 |
 | `/announcement/list` | GET | 公告列表 |
 
-## License
-
-MIT License
-
 <!-- project-chart:start -->
 
 ## Project Composition
@@ -217,3 +213,9 @@ MIT License
 
 <sub>55 files by type · snapshot 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## License
+
+MIT License
+
+
